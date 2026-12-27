@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MedBridge
 
 MedBridge is a synthetic-data prototype based on the supplied MedBridge project proposal and individual requirements report. The repository follows the requested React/Vite frontend, Express/TypeScript API, PostgreSQL migration/seed, and API-documentation structure.
@@ -70,3 +71,7 @@ The prototype includes:
 All records are synthetic. Do not enter real patient names, identifiers, clinical information, credentials, or confidential facility data. The prototype is not a medical device and must not be used for diagnosis, prescribing, clinical triage or treatment.
 
 This is not production-ready security: the demo UI stores workflow data in browser local storage; the API does not authenticate users or enforce server-side RBAC/consent; and the API's sample state is in memory. PostgreSQL ACID workflows, tamper-resistant audit, real QR scanning, facility SOP validation, local regulatory review, live sensors and external integrations remain future implementation work. UI visibility is not an access-control boundary.
+=======
+# Med_Bridge
+hi hello 
+>>>>>>> 06cc589cf9967294a73b2a36f5ea3af2e8e3a442
